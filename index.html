@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SentinelAI - Cybersecurity Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Top Navbar -->
+        <header class="top-navbar">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <h1>Sentinel<span>AI</span></h1>
+            </div>
+            <nav class="nav-items">
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">Scan</a>
+                <a href="#">Threat Logs</a>
+                <a href="#">Reports</a>
+                <a href="#">Settings</a>
+            </nav>
+            <div class="user-profile">
+                <div class="notification-bell">
+                    <span class="badge">3</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                </div>
+                <div class="avatar">
+                    <img src="https://i.pravatar.cc/150?u=a042581f4e29026704d" alt="Analyst Avatar">
+                </div>
+            </div>
+        </header>
+
+        <div class="main-layout">
+            <!-- Left Sidebar -->
+            <aside class="left-sidebar">
+                <ul class="sidebar-menu">
+                    <li class="active">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                        Dashboard
+                    </li>
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        Scan Email
+                    </li>
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                        Scan URL
+                    </li>
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        Prompt Injection Scanner
+                    </li>
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                        Threat Logs
+                    </li>
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                        Security Insights
+                    </li>
+                </ul>
+            </aside>
+
+            <!-- Main Dashboard Area -->
+            <main class="dashboard-area">
+                <!-- Stats Cards -->
+                <section class="stats-grid">
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon threat-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Total Threats Detected</h3>
+                            <div class="stat-value">12,483</div>
+                            <div class="stat-trend positive">↑ 14% vs last week</div>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon alert-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 19 21 5 21 12 2"></polygon><line x1="12" y1="16" x2="12" y2="16"></line><line x1="12" y1="9" x2="12" y2="13"></line></svg>
+                        </div>
+                        <div class="stat-info">
+                            <h3>High Risk Alerts</h3>
+                            <div class="stat-value danger-text">432</div>
+                            <div class="stat-trend negative">↑ 5% requires action</div>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon url-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        </div>
+                        <div class="stat-info">
+                            <h3>URLs Scanned</h3>
+                            <div class="stat-value">845,901</div>
+                            <div class="stat-trend neutral">- 2% vs last week</div>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon email-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path></svg>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Emails Scanned</h3>
+                            <div class="stat-value">2.4M</div>
+                            <div class="stat-trend positive">↑ 8% vs last week</div>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="workspace-grid">
+                    <!-- Scanner Panel -->
+                    <section class="scanner-panel glass-panel">
+                        <div class="panel-header">
+                            <h2>Threat Scanner</h2>
+                            <div class="scan-type-selector">
+                                <button class="type-btn active" data-type="email">Email</button>
+                                <button class="type-btn" data-type="url">URL</button>
+                                <button class="type-btn" data-type="prompt">Prompt</button>
+                            </div>
+                        </div>
+                        
+                        <div class="input-area">
+                            <div class="input-group" id="email-input">
+                                <label>Target Content / Headers</label>
+                                <textarea placeholder="Paste email content, headers, or raw source here for analysis..."></textarea>
+                            </div>
+                            <div class="input-group hidden" id="url-input">
+                                <label>Target URL</label>
+                                <input type="text" placeholder="https://suspicious-domain.com/login">
+                            </div>
+                            <div class="input-group hidden" id="prompt-input">
+                                <label>Prompt / LLM Input</label>
+                                <textarea placeholder="Paste prompt to scan for jailbreaks or injections..."></textarea>
+                            </div>
+                        </div>
+
+                        <div class="action-area">
+                            <button id="scan-btn" class="cyber-button">
+                                <span class="btn-content">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                    INITIATE SCAN
+                                </span>
+                                <span class="btn-glitch"></span>
+                            </button>
+                        </div>
+                    </section>
+
+                    <!-- Results Panel -->
+                    <section id="results-panel" class="results-panel glass-panel hidden">
+                        <div class="panel-header">
+                            <h2>Analysis Results</h2>
+                            <div class="badge status-badge danger">High Risk</div>
+                        </div>
+
+                        <div class="results-grid">
+                            <!-- Risk Gauge -->
+                            <div class="risk-meter-container">
+                                <div class="circular-progress" data-progress="92">
+                                    <svg class="progress-ring" width="120" height="120">
+                                        <circle class="progress-ring-bg" cx="60" cy="60" r="54"></circle>
+                                        <circle class="progress-ring-circle" cx="60" cy="60" r="54"></circle>
+                                    </svg>
+                                    <div class="risk-score">
+                                        <span class="score-value">92</span>
+                                        <span class="score-label">/100</span>
+                                    </div>
+                                </div>
+                                <h3>Threat Severity</h3>
+                                <p class="threat-type">Type: <span class="highlight-phishing">Phishing</span></p>
+                            </div>
+
+                            <div class="analysis-details">
+                                <div class="explanation-box">
+                                    <h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg> Why it was flagged</h3>
+                                    <ul class="flag-list">
+                                        <li><span class="flag-icon alert">!</span> <strong>Suspicious link detected:</strong> Domain mismatch (paypal-security-update.com vs paypal.com)</li>
+                                        <li><span class="flag-icon alert">!</span> <strong>Urgent language:</strong> Induces artificial urgency to bypass scrutiny</li>
+                                        <li><span class="flag-icon warn">⚠</span> <strong>Suspicious keywords:</strong> "Account suspended", "Immediate action required"</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="action-box">
+                                    <h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> Recommended Action</h3>
+                                    <ul class="action-list">
+                                        <li><strong>Block:</strong> Do not click suspicious links or download attachments.</li>
+                                        <li><strong>Report:</strong> Forward to security operations center.</li>
+                                        <li><strong>Verify:</strong> Contact sender via alternative channel to verify identity.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Threat Log Table -->
+                <section class="threat-logs glass-panel">
+                    <div class="panel-header">
+                        <h2>Recent Threat Logs</h2>
+                        <button class="btn-text">View All</button>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="cyber-table">
+                            <thead>
+                                <tr>
+                                    <th>Timestamp</th>
+                                    <th>Input Type</th>
+                                    <th>Threat Type</th>
+                                    <th>Risk Score</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="cell-time">2026-03-16 12:45:02</td>
+                                    <td>Email</td>
+                                    <td><span class="threat-tag phishing">Phishing</span></td>
+                                    <td><span class="score high">92</span></td>
+                                    <td><span class="status-indicator blocked">Blocked</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="cell-time">2026-03-16 12:41:15</td>
+                                    <td>URL</td>
+                                    <td><span class="threat-tag malware">Malicious URL</span></td>
+                                    <td><span class="score high">88</span></td>
+                                    <td><span class="status-indicator blocked">Blocked</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="cell-time">2026-03-16 12:35:40</td>
+                                    <td>Prompt</td>
+                                    <td><span class="threat-tag injection">Prompt Injection</span></td>
+                                    <td><span class="score medium">65</span></td>
+                                    <td><span class="status-indicator flagged">Flagged</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="cell-time">2026-03-16 12:20:11</td>
+                                    <td>Email</td>
+                                    <td><span class="threat-tag safe">Clean</span></td>
+                                    <td><span class="score low">12</span></td>
+                                    <td><span class="status-indicator passed">Passed</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    
+    <div class="scan-overlay hidden" id="scan-overlay">
+        <div class="loader">
+            <div class="scanner-line"></div>
+            <div class="cyber-hexagons">
+                <div class="hex"></div>
+                <div class="hex"></div>
+                <div class="hex"></div>
+            </div>
+            <div class="loader-text">ANALYZING THREAT VECTORS...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
